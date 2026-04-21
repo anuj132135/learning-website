@@ -1,0 +1,117 @@
+.card,
+.content-list,
+.content-list a,
+body {
+    color: var(--secondary);
+}
+.card,
+.content-list,
+.nav,
+body {
+    background-color: var(--primary);
+}
+.content-list,
+.nav span {
+    transform-origin: 0;
+    transition: 0.2s linear;
+}
+.content-list a {
+    text-decoration: none;
+}
+.content-list span:hover {
+    color: var(--primary);
+    background-color: var(--secondary);
+    color: var(--primary);
+}
+body {
+    margin: 0;
+    padding: 0;
+}
+* {
+    box-sizing: border-box;
+    font-family: "Roboto Slab", serif;
+}
+:root {
+    --primary: #101820;
+    --secondary: #fee715;
+}
+.nav {
+    padding: 0.5rem 1rem;
+    border-bottom: 1px solid var(--secondary);
+}
+.nav-icon {
+    height: 2rem;
+    width: 2rem;
+}
+#click-content-list {
+    position: absolute;
+    opacity: 0;
+    display: block;
+    z-index: 1;
+}
+.nav span {
+    width: 2rem;
+    height: 5px;
+    background-color: var(--secondary);
+    margin-top: 6px;
+    display: block;
+    z-index: 0;
+}
+.content-list {
+    width: 15%;
+    height: 100vh;
+    position: fixed;
+    left: -20rem;
+    border-top: 1px solid var(--secondary);
+    border-right: 1px solid var(--secondary);
+    z-index: 1;
+}
+.content-list span {
+    display: inline-block;
+    width: 100%;
+    border-bottom: 2px solid;
+    text-align: center;
+    padding: 0.5rem 0;
+}
+.card {
+    z-index: -1;
+    width: 60%;
+    margin: 1rem auto;
+    border: 2px solid var(--secondary);
+}
+.card-header {
+    border-bottom: 1px solid var(--secondary);
+}
+.content {
+    width: 60%;
+    margin: auto;
+    padding: 1rem;
+}
+.code {
+    border: 0.2px solid var(--secondary);
+    color: #ab51ff;
+    padding: 1rem;
+    background-color: #000;
+}
+footer{
+    width: 100%;
+}
+@media only screen and (max-width: 1024px) {
+    .content-list {
+        width: 12rem;
+        position: fixed;
+        left: -20rem;
+        z-index: 1;
+    }
+    .card {
+        width: 90%;
+        background-color: var(--primary);
+        color: var(--secondary);
+        margin: 1rem auto;
+    }
+    .content {
+        width: 90%;
+        margin: auto;
+        padding: 1rem;
+    }
+}

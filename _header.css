@@ -1,0 +1,252 @@
+.nav,
+header {
+    position: sticky;
+}
+header,
+nav a:hover {
+    border-bottom: 2px solid var(--secondary);
+}
+.profile,
+header {
+    background-color: var(--primary);
+}
+.connection button a,
+.logo,
+.profile,
+nav a {
+    color: var(--secondary);
+}
+.profile-dp,
+.profile-image {
+    background-image: url(images/defaultdp.jpg);
+    background-position: center;
+}
+.connection button a:hover,
+.connection button:hover,
+.profile_btn:hover,
+.profile button:hover {
+    color: var(--primary);
+    background-color: var(--secondary);
+}
+.connection button a,
+.profile a,
+nav a {
+    text-decoration: none;
+}
+#nav-icon input,
+.profile,
+aside {
+    display: none;
+}
+body {
+    margin: 0;
+    padding: 0;
+}
+* {
+    box-sizing: border-box;
+    font-family: "Roboto Slab", serif;
+}
+header {
+    display: flex;
+    justify-content: space-between;
+    padding: 1rem;
+    top: 0;
+    z-index: 2;
+}
+.logo {
+    font-size: 25px;
+    font-family: "Indie Flower", cursive;
+    font-weight: 700;
+}
+.nav {
+    top: 4.5rem;
+}
+nav a {
+    padding: 5px 10px;
+}
+.connection button {
+    border: 2px solid var(--secondary);
+    background-color: transparent;
+    margin: 0 5px;
+    border-radius: 2px;
+}
+.profile-dp,
+.profile-dp img,
+input {
+    border-radius: 50%;
+    height: 2rem;
+    width: 2rem;
+}
+.connection button a {
+    padding: 2px 6px;
+}
+.profile-dp {
+    background-size: 2rem;
+    position: relative;
+    margin-right: 1rem;
+}
+.profile-dp p {
+    position: absolute;
+    right: -1rem;
+    top: 3px;
+}
+.profile-image input,
+.profile-image p {
+    right: 0;
+    cursor: pointer;
+    position: absolute;
+}
+.profile-dp img,
+input {
+    position: absolute;
+}
+.profile-dp input {
+    opacity: 0;
+}
+.profile {
+    top: 4.5rem;
+    right: 1rem;
+    width: 15rem;
+    padding: 2rem 0;
+    border: 0.5px solid var(--secondary);
+    position: fixed;
+    z-index: 1;
+}
+#uploaded-image,
+.profile-image {
+    height: 7rem;
+    width: 7rem;
+    border-radius: 50%;
+}
+.profile-image {
+    background-size: 7rem;
+    position: relative;
+}
+#uploaded-image {
+    border: 2px solid var(--secondary);
+}
+.profile-image input {
+    bottom: 0;
+    z-index: 1;
+    opacity: 0;
+}
+.profile-image p {
+    bottom: -10px;
+    font-size: 1.5rem;
+    color: #000;
+    background-color: #fff;
+    border-radius: 50%;
+    z-index: 0;
+}
+.profile button {
+    width: 10rem;
+    border: 2px solid var(--secondary);
+    color: var(--secondary);
+    background-color: transparent;
+    position: relative;
+    margin-top: 1rem;
+}
+.profile input[type="submit"] {
+    border-radius: 0;
+    width: 10rem;
+    position: absolute;
+    top: 0;
+    left: 0;
+    opacity: 0;
+}
+.profile_btn {
+    width: 100%;
+    padding: 2px 0;
+    border-bottom: 2px solid var(--secondary);
+    margin: 1rem 0;
+    color: var(--secondary);
+}
+@media only screen and (max-width: 1024px) {
+    #bar1,
+    #bar2,
+    #bar3,
+    #nav-icon input {
+        width: 2rem;
+        z-index: 1;
+        display: block;
+    }
+    #nav-icon input,
+    aside a,
+    header {
+        display: block;
+    }
+    aside a,
+    nav {
+        padding: 10px 0;
+    }
+    #bar1,
+    #bar2,
+    #bar3,
+    aside a:hover {
+        background-color: var(--secondary);
+    }
+    .connection,
+    .profile-dp {
+        top: 0.8rem;
+    }
+    #nav-icon input,
+    .connection,
+    .profile,
+    .profile-dp,
+    aside {
+        position: absolute;
+    }
+    .connection button,
+    .profile,
+    aside {
+        display: none;
+    }
+    .logo {
+        border-bottom: 1px solid var(--secondary);
+    }
+    .connection {
+        right: 1.5rem;
+    }
+    .profile,
+    .profile-dp {
+        right: 1rem;
+    }
+    #nav-icon {
+        height: 2rem;
+        width: 2rem;
+    }
+    #nav-icon input {
+        height: 2rem;
+        left: 5px;
+        opacity: 0;
+    }
+    #bar1,
+    #bar2,
+    #bar3 {
+        height: 5px;
+        margin: 6px;
+        transform-origin: 0;
+        transition: 0.2s linear;
+    }
+    aside {
+        top: 4;
+        right: 0;
+        width: 40%;
+        height: 10rem;
+        background-color: var(--primary);
+    }
+    aside a {
+        color: var(--secondary);
+        text-decoration: none;
+        text-align: center;
+        border-bottom: 1px solid;
+    }
+    aside a:hover {
+        color: var(--primary);
+    }
+    .profile {
+        width: 13rem;
+        position: fixed;
+        top: 4.5rem;
+    }
+}

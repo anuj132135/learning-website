@@ -1,0 +1,32 @@
+footer{
+    /* background-color: rgb(60, 57, 57); */
+    border-bottom: 1px solid var(--secondary);
+    border-top: 1px solid var(--secondary); 
+    padding: 1rem;
+}
+footer h2{
+    text-align: center;
+    text-decoration: underline;
+}
+footer a{
+    text-decoration: none;
+    margin: 1rem;
+}
+footer img{
+    height: 2rem;
+    width: 2rem;
+    border-radius: 50%;
+}
+footer img:hover{
+    background-color: grey;
+    box-shadow: 0px 5px 10px black;
+}
+ footer center{
+    margin: 2rem;
+}
+.foot{
+    text-align: center;
+    background-color: black;
+    border-top: 1px solid var(--secondary);
+    padding: 0.5rem;
+}
